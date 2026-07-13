@@ -1,0 +1,5 @@
+gradio>=4.44
+tensorflow>=2.15
+numpy
+pillow
+matplotlib
