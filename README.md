@@ -35,20 +35,26 @@ After comparison, **EfficientNet** was selected as the final model due to better
 
 ---
 
-##  Limitation
+##  Limitations
 
 The model may sometimes confuse between:
 
 * **Caries**
 * **Gingivitis**
 
-Due to their visual similarity.
+This happens **due to their visual similarity**, which makes them difficult to distinguish. Improving dataset quality can help reduce this issue.
 
 ---
 
 ##  Deployment
 
-The model is deployed using **Gradio**, allowing users to upload images and get predictions بسهولة.
+The model is deployed using **Gradio**, allowing users to upload images and get predictions easily.
+
+---
+
+##  Running the Project
+
+**Note:** This project was developed on **Kaggle**, so when running it locally, make sure to update the dataset paths to match your local environment.
 
 
 ---
@@ -68,8 +74,6 @@ The model is deployed using **Gradio**, allowing users to upload images and get 
 * Improve class balance
 * Use advanced augmentation techniques
 * Try more robust architectures
-
-
 
 
 
